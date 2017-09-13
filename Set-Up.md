@@ -1,3 +1,6 @@
+# Git Guidelines
+[http://rogerdudler.github.io/git-guide/](http://rogerdudler.github.io/git-guide/)
+
 ## Github Setup
 1. Initialize git in a directory (folder) you want to "track" changes with.
 
