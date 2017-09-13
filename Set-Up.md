@@ -11,27 +11,13 @@
 
 ***
 
-## Updating/Pushing Shopify theme and github repository changes
-
-* Shopify Theme kit
-
-1. Push updates from local
-
-      >`theme upload`
-
-      _* `>theme upload` will update all file states to Shopify and create any files that are not on Shopify’s servers._
-
-      or to simply synchronize changes from your local, use
-
-      >`cd D:\Shopify-dev\tejocotex-dev`
-      
-      >`theme watch`
+## Updating/Pushing github repository changes
 
 * Github
 
 1. Add all files and commit
 
-    >`cd D:\Shopify-dev`
+    >`cd C:\xampp\htdocs\jasonobeirne\wp-content\themes\Jason Obeirne`
 
     >`git add --all`
 
@@ -43,19 +29,11 @@
 
 ## Downloading/Pulling Updated Shopify theme and github repository
 
-* Shopify Theme kit
-
-1. Download the updated/latest version
-
-      >`cd D:\Shopify-dev\tejocotex-dev`
-
-      >`theme download`
-
 * Github
 
 1. Download the updated/latest version
 
-    >`cd D:\Shopify-dev\tejocotex-dev`
+    >`cd C:\xampp\htdocs\jasonobeirne\wp-content\themes\Jason Obeirne`
 
     >`git pull origin master`
 
