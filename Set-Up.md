@@ -1,7 +1,7 @@
 ## Github Setup
 1. Initialize git in a directory (folder) you want to "track" changes with.
 
-    >`cd C:/xampp/htdocs/jasonobeirne/wp-content/themes/Jason Obeirne`
+    >`cd C:/xampp/htdocs/jasonobeirne/wp-content/themes/"Jason Obeirne"`
 
     >`git init`
 
@@ -15,7 +15,7 @@
 
 1. Add all files and commit
 
-    >`cd C:/xampp/htdocs/jasonobeirne/wp-content/themes/Jason Obeirne`
+    >`cd C:/xampp/htdocs/jasonobeirne/wp-content/themes/"Jason Obeirne"`
 
     >`git add --all`
 
@@ -29,7 +29,7 @@
 
 1. Download the updated/latest version
 
-    >`cd C:/xampp/htdocs/jasonobeirne/wp-content/themes/Jason Obeirne`
+    >`cd C:/xampp/htdocs/jasonobeirne/wp-content/themes/"Jason Obeirne"`
 
     >`git pull origin master`
 
