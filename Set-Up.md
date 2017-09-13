@@ -7,7 +7,7 @@
 
 2. Specify github repository
 
-    >`git remote add origin https://github.com/rsrpedido/tejocotex-dev.git`
+    >`git remote add origin https://github.com/romel-gmktg/jasonobriene-dev.git`
 
 ***
 
@@ -27,7 +27,7 @@
 
     >`git push -u origin master`
 
-## Downloading/Pulling Updated Shopify theme and github repository
+## Downloading/Pulling Updated github repository
 
 * Github
 
@@ -40,5 +40,4 @@
 ***
 
 ### References:
-- [https://shopify.github.io/themekit/#installation](https://shopify.github.io/themekit/#installation)
 - [https://www.codingforentrepreneurs.com/blog/setup-git-github-repo/](https://www.codingforentrepreneurs.com/blog/setup-git-github-repo/)
