@@ -1,7 +1,7 @@
 ## Github Setup
 1. Initialize git in a directory (folder) you want to "track" changes with.
 
-    >`cd D:\Shopify-dev`
+    >`cd C:\xampp\htdocs\jasonobeirne\wp-content\themes\Jason Obeirne`
 
     >`git init`
 
