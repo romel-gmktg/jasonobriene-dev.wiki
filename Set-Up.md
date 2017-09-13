@@ -13,8 +13,6 @@
 
 ## Updating/Pushing github repository changes
 
-* Github
-
 1. Add all files and commit
 
     >`cd C:\xampp\htdocs\jasonobeirne\wp-content\themes\Jason Obeirne`
@@ -28,8 +26,6 @@
     >`git push -u origin master`
 
 ## Downloading/Pulling Updated github repository
-
-* Github
 
 1. Download the updated/latest version
 
